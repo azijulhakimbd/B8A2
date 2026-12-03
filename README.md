@@ -5,7 +5,7 @@ A scalable, modular backend REST API built with Node.js, TypeScript, Express 5, 
 ## Live Links & Submission
 
 - **GitHub Repository:** [https://github.com/azijulhakimbd/B8A2](https://github.com/azijulhakimbd/B8A2)
-- **Live Deployment:** []()
+- **Live Deployment:** [https://b8-a2-taupe.vercel.app/](https://b8-a2-taupe.vercel.app/)
 - **Interview Video:** [https://drive.google.com/file/d/1EFUuH3Xot0-c7PH6zmN5e7X8jwuKzGE6/view?usp=sharing](https://drive.google.com/file/d/1EFUuH3Xot0-c7PH6zmN5e7X8jwuKzGE6/view?usp=sharing)
 
 ## Technology Stack
