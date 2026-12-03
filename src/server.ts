@@ -67,5 +67,9 @@ const startServer = async (): Promise<void> => {
   }
 };
 
-// Start application
-void startServer();
+// Start local HTTP server (Vercel @vercel/node invokes the exported app directly)
+if (!process.env.VERCEL) {
+  void startServer();
+}
+
+export default app;

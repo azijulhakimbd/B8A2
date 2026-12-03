@@ -4,9 +4,9 @@ A scalable, modular backend REST API built with Node.js, TypeScript, Express 5, 
 
 ## Live Links & Submission
 
-- **GitHub Repository:** `<https://github.com/azijulhakimbd/B8A2>`
-- **Live Deployment:** `<#>`
-- **Interview Video:** `<#>`
+- **GitHub Repository:** [https://github.com/azijulhakimbd/B8A2](https://github.com/azijulhakimbd/B8A2)
+- **Live Deployment:** []()
+- **Interview Video:** [https://drive.google.com/file/d/1EFUuH3Xot0-c7PH6zmN5e7X8jwuKzGE6/view?usp=sharing](https://drive.google.com/file/d/1EFUuH3Xot0-c7PH6zmN5e7X8jwuKzGE6/view?usp=sharing)
 
 ## Technology Stack
 
@@ -23,6 +23,8 @@ A scalable, modular backend REST API built with Node.js, TypeScript, Express 5, 
 ├── README.md
 ├── package.json
 ├── tsconfig.json
+├── tsup.config.ts
+├── vercel.json
 ├── .env.example
 ├── sql/
 │   └── schema.sql
